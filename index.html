@@ -21,6 +21,12 @@
             display: block;
             text-align: center;
         }
+        .character-video {
+            max-width: 200px; /* Ajusta el tamaño según necesites */
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin: 1rem auto;
+        }
     </style>
 </head>
 <body class="bg-gray-100 text-[#333d47]">
@@ -49,6 +55,8 @@
                         <span class="text-xl font-bold text-white bg-[#00a859] rounded-full px-4 py-2 mb-4 inline-block">Paso 1: Saludo</span>
                         <p class="text-lg mt-4 font-semibold">Meta: Reforzar la presencia de marca.</p>
                         <p class="mt-2 p-3 bg-gray-200 rounded-lg text-xl font-bold text-[#333d47]">"¡Bienvenido(a) Aramco!"</p>
+                        <!-- VIDEO 1: SALUDO -->
+                        <video src="saludo.mp4" autoplay loop muted playsinline class="character-video"></video>
                     </div>
                     <div class="flow-arrow"></div>
 
@@ -68,7 +76,11 @@
                         <div class="space-y-3 mt-4">
                             <p class="p-3 bg-gray-200 rounded-lg text-lg font-semibold">Indicar surtidor en cero y preguntar: "¿Gasolina o Diesel?".</p>
                             <p class="p-3 bg-gray-200 rounded-lg text-lg font-semibold">Ofrecer limpieza de vidrios.</p>
-                            <p class="p-3 bg-yellow-200 rounded-lg text-xl font-bold text-[#333d47]">"Pagando con la App acumula Millas Latam Pass o pesos Mi Club Lider."</p>
+                            <div class="flex flex-col md:flex-row items-center justify-center gap-4 p-3 bg-yellow-200 rounded-lg">
+                                <p class="text-xl font-bold text-[#333d47]">"Pagando con la App acumula Millas Latam Pass o pesos Mi Club Lider."</p>
+                                <!-- VIDEO 2: INVITACION -->
+                                <video src="invitacion.mp4" autoplay loop muted playsinline class="character-video" style="max-width: 150px;"></video>
+                            </div>
                         </div>
                     </div>
                      <div class="flow-arrow"></div>
@@ -110,6 +122,8 @@
                         <span class="text-xl font-bold text-white bg-[#00a859] rounded-full px-4 py-2 mb-4 inline-block">Paso 5: Despedida</span>
                         <p class="text-lg mt-4 font-semibold">Meta: Cerrar la interacción de forma positiva.</p>
                         <p class="mt-2 p-3 bg-gray-200 rounded-lg text-xl font-bold text-[#333d47]">"¡Que tenga un buen día!, ¡Gracias por venir!."</p>
+                        <!-- VIDEO 3: DESPEDIDA -->
+                        <video src="despedida.mp4" autoplay loop muted playsinline class="character-video"></video>
                     </div>
 
                  </div>
